@@ -239,8 +239,8 @@
       - [[https://akiba-pc.watch.impress.co.jp/docs/wakiba/find/1391302.html][AKIBA PC Hotline!様でご紹介いただきました！]]
 
 *** セガサターンCDシステムのうすい本
-    [[https://techbookfest.org/product/5821234367430656][file:uss2_cover.png]]
-    → *[[https://techbookfest.org/product/5821234367430656][PDF版(技術書典オンラインマーケット)(上記画像リンク先と同じ)]]　　　　　紙版([[https://channel.beep-shop.com/products/detail/19322][BEEP]],[[https://ecs.toranoana.jp/tora/ec/item/040030961389/][とらのあな]],[[https://www.melonbooks.co.jp/detail/detail.php?product_id=1178260][メロンブックス]])*
+    [[file:Understanding-the-Sega-Saturn2.pdf][file:uss2_cover.png]]
+    → *PDF版([[file:Understanding-the-Sega-Saturn2.pdf][PDFファイル直リンク(表紙画像リンク先と同じ)]],[[https://techbookfest.org/product/5821234367430656][技術書典オンラインマーケット]])　　　　　紙版([[https://channel.beep-shop.com/products/detail/19322][BEEP]],[[https://ecs.toranoana.jp/tora/ec/item/040030961389/][とらのあな]],[[https://www.melonbooks.co.jp/detail/detail.php?product_id=1178260][メロンブックス]])*
 
     - 初版発行日: 2021/12/31 (コミックマーケット99)
     - セガサターンのCDドライブ周りは実は内部的に独立したシステムになっています
@@ -249,8 +249,8 @@
       - [[https://akiba-pc.watch.impress.co.jp/docs/wakiba/find/1387883.html][AKIBA PC Hotline!様でご紹介いただきました！]]
 
 *** エミュレータのコードを読んでわかるセガサターン
-    [[https://techbookfest.org/product/5711801452855296][file:uss_cover.png]]
-    → *[[https://techbookfest.org/product/5711801452855296][PDF版(技術書典オンラインマーケット)(上記画像リンク先と同じ)]]　　　　　紙版([[https://channel.beep-shop.com/products/detail/13279][BEEP]],[[https://ecs.toranoana.jp/tora/ec/item/040030925359/][とらのあな]],[[https://www.melonbooks.co.jp/detail/detail.php?product_id=1077270][メロンブックス]])*
+    [[file:Understanding-the-Sega-Saturn.pdf][file:uss_cover.png]]
+    → *PDF版([[file:Understanding-the-Sega-Saturn.pdf][PDFファイル直リンク(表紙画像リンク先と同じ)]],[[https://techbookfest.org/product/5711801452855296][技術書典オンラインマーケット]])　　　　　紙版([[https://channel.beep-shop.com/products/detail/13279][BEEP]],[[https://ecs.toranoana.jp/tora/ec/item/040030925359/][とらのあな]],[[https://www.melonbooks.co.jp/detail/detail.php?product_id=1077270][メロンブックス]])*
 
     - 初版発行日: 2021/07/10 (技術書典11)
     - セガサターンエミュレータ「Yabause」のソースコードを読むことで、セガサターンというハードがどんな作りのハードだったのかを知る、という本です
